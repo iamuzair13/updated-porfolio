@@ -57,7 +57,6 @@ All in **`src/config/site.ts`** unless noted:
 
 - [ ] `email` — currently `YOUR_EMAIL`
 - [ ] `linkedin` — currently `YOUR_LINKEDIN_URL`
-- [ ] `github` — currently `YOUR_GITHUB_URL`
 - [ ] `public/assets/imgs/placeholder/avatar.svg` — replace with a real photo
 - [ ] `project-card.svg` / `project-wide.svg` / `hero-card.svg` — replace with real project shots, or keep
 - [ ] `public/assets/favicon.svg` — initials favicon; swap for a custom one if desired

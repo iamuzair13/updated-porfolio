@@ -11,7 +11,6 @@ export const SITE = {
     location: "Lahore, Pakistan",
     email: "YOUR_EMAIL",
     linkedin: "YOUR_LINKEDIN_URL",
-    github: "YOUR_GITHUB_URL",
     siteTitle: "Uzair — Full Stack Web Developer",
     siteDescription:
         "Uzair — Full stack web developer in Lahore, Pakistan. I build institutional and product-grade systems with React, Next.js, TypeScript and Node/Express, and I'm moving into AI-powered applications.",
