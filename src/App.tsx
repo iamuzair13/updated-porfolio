@@ -12,22 +12,7 @@ import ComingSoonPage from "@/pages/ComingSoonPage";
 import Contact1Page from "@/pages/Contact1Page";
 import Contact2Page from "@/pages/Contact2Page";
 import FaqsPage from "@/pages/FaqsPage";
-import Home10Page from "@/pages/Home10Page";
-import Home11Page from "@/pages/Home11Page";
-import Home12Page from "@/pages/Home12Page";
-import Home13Page from "@/pages/Home13Page";
-import Home14Page from "@/pages/Home14Page";
-import Home15Page from "@/pages/Home15Page";
 import Home16Page from "@/pages/Home16Page";
-import Home1Page from "@/pages/Home1Page";
-import Home2Page from "@/pages/Home2Page";
-import Home3Page from "@/pages/Home3Page";
-import Home4Page from "@/pages/Home4Page";
-import Home5Page from "@/pages/Home5Page";
-import Home6Page from "@/pages/Home6Page";
-import Home7Page from "@/pages/Home7Page";
-import Home8Page from "@/pages/Home8Page";
-import Home9Page from "@/pages/Home9Page";
 import Portfolio1Page from "@/pages/Portfolio1Page";
 import Portfolio2Page from "@/pages/Portfolio2Page";
 import Portfolio3Page from "@/pages/Portfolio3Page";
@@ -95,8 +80,6 @@ export default function App() {
         <Route path="/contact-1" element={<Contact1Page />} />
         <Route path="/contact-2" element={<Contact2Page />} />
         <Route path="/faqs" element={<FaqsPage />} />
-        <Route path="/index-2" element={<Home2Page />} />
-        <Route path="/index-2-dark" element={<Home2Page />} />
         <Route path="/portfolio-1" element={<Portfolio1Page />} />
         <Route path="/portfolio-2" element={<Portfolio2Page />} />
         <Route path="/portfolio-3" element={<Portfolio3Page />} />
@@ -120,58 +103,6 @@ export default function App() {
         <Route path="/services-details" element={<ServicesDetailsPage />} />
         <Route path="/team" element={<TeamPage />} />
         <Route path="/team-details" element={<TeamDetailsPage />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={3} footerStyle={3} />}>
-        <Route path="/index-3" element={<Home3Page />} />
-        <Route path="/index-3-dark" element={<Home3Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={4} footerStyle={4} />}>
-        <Route path="/index-4" element={<Home4Page />} />
-        <Route path="/index-4-dark" element={<Home4Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={5} footerStyle={5} />}>
-        <Route path="/index-5" element={<Home5Page />} />
-        <Route path="/index-5-dark" element={<Home5Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={6} footerStyle={6} mainClass="bg-neutral-50" />}>
-        <Route path="/index-6" element={<Home6Page />} />
-        <Route path="/index-6-dark" element={<Home6Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={7} footerStyle={7} />}>
-        <Route path="/index-7" element={<Home7Page />} />
-        <Route path="/index-7-dark" element={<Home7Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={8} footerStyle={8} />}>
-        <Route path="/index-8" element={<Home8Page />} />
-        <Route path="/index-8-dark" element={<Home8Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={9} footerStyle={9} />}>
-        <Route path="/index-9" element={<Home9Page />} />
-        <Route path="/index-9-dark" element={<Home9Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={10} footerStyle={10} />}>
-        <Route path="/index-10" element={<Home10Page />} />
-        <Route path="/index-10-dark" element={<Home10Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={11} footerStyle={11} />}>
-        <Route path="/index-11" element={<Home11Page />} />
-        <Route path="/index-11-dark" element={<Home11Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={12} footerStyle={12} />}>
-        <Route path="/index-12" element={<Home12Page />} />
-        <Route path="/index-12-dark" element={<Home12Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={13} footerStyle={13} />}>
-        <Route path="/index-13" element={<Home13Page />} />
-        <Route path="/index-13-dark" element={<Home13Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={14} footerStyle={14} />}>
-        <Route path="/index-14" element={<Home14Page />} />
-        <Route path="/index-14-dark" element={<Home14Page />} />
-      </Route>
-      <Route element={<MainLayout headerStyle={15} footerStyle={15} />}>
-        <Route path="/index-15" element={<Home15Page />} />
-        <Route path="/index-15-dark" element={<Home15Page />} />
       </Route>
       <Route element={<MainLayout headerStyle={1} footerStyle={1} />}>
         <Route path="/index-16" element={<Home16Page />} />
