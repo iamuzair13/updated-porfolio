@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
-// Home 4 Section 1 - Hero (AI & Technology Agency)
+import { SITE } from "@/config/site";
+import { anchorClickHandler } from "@/shared/utils/scrollTo";
+// Home 4 Section 1 - Hero
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -20,23 +22,23 @@ const TAG_ARROW_SVG = (
 );
 
 const CARDS_IMGS = [
-    "/assets/imgs/pages/img-43-lg.webp",
-    "/assets/imgs/pages/img-74.webp",
-    "/assets/imgs/pages/img-75.webp",
+    "/assets/imgs/placeholder/hero-card.svg",
+    "/assets/imgs/placeholder/hero-card.svg",
+    "/assets/imgs/placeholder/hero-card.svg",
 ];
 
 const TAGS = [
-    "AI Automations",
-    "MVP Development",
-    "CRM Integrations",
-    "Workflow Systems",
-    "Cloud & APIs",
+    "React & Next.js",
+    "TypeScript",
+    "Node & Express",
+    "PostgreSQL",
+    "AI Applications",
 ];
 const FOOTER_NAV = [
-    { label: "Automations & Integrations", href: "/services-2" },
-    { label: "MVP Development", href: "/services-2" },
-    { label: "Network Integration", href: "/services-2" },
-    { label: "Launch & Scale", href: "/services-2" },
+    { label: "About", href: "#about" },
+    { label: "Experience", href: "#experience" },
+    { label: "Projects", href: "#projects" },
+    { label: "Contact", href: "#contact" },
 ];
 
 function AtBtn({
@@ -49,20 +51,21 @@ function AtBtn({
     className?: string;
 }) {
     return (
-        <Link to={href} className={`at-btn text-white rounded-0 ${className}`.trim()}>
+        <a href={href} onClick={(e) => anchorClickHandler(e, href)} className={`at-btn text-white rounded-0 ${className}`.trim()}>
             <span>{children}</span>
             <i>
                 {ARROW_SVG}
                 {ARROW_SVG}
             </i>
-        </Link>
+        </a>
     );
 }
 
 function AtBtnBorder({ href, label }: { href: string; label: string }) {
     return (
-        <Link
-            to={href}
+        <a
+            href={href}
+            onClick={(e) => anchorClickHandler(e, href)}
             className="at-btn at-btn-border-white ps-2 pt-20 pb-20 pe-2 text-white bg-transparent rounded-0 border-bottom-0 border-start-0 border-end-0 w-100"
         >
             <span>
@@ -73,13 +76,13 @@ function AtBtnBorder({ href, label }: { href: string; label: string }) {
                 {ARROW_SVG}
                 {ARROW_SVG}
             </i>
-        </Link>
+        </a>
     );
 }
 
 export default function Section1() {
     return (
-        <div className="bg-neutral-50">
+        <div className="bg-neutral-50" id="home">
             <div className="container-2200 sec-1-home-4-wrap p-relative z-0 pt-85">
                 <div
                     className="sec-1-home-4 bg-linear-opacity p-relative bg-cover mt-20 rounded-5 mx-lg-3 mx-2"
@@ -89,21 +92,21 @@ export default function Section1() {
                         <div className="row align-items-start">
                             <div className="col-12">
                                 <span className="sec-1-home-4__tagline d-inline-block mb-30">
-                                    [AI Automations and MVP Development]
+                                    [{SITE.role} — {SITE.location}]
                                 </span>
                             </div>
                             <div className="col-xxl-5 col-lg-5 mb-5 mb-lg-0 pe-xxl-5">
                                 <h4 className="sec-1-home-4__headline fw-600 text-white mb-4 mb-md-5 lh-1">
-                                    We build AI automations, MVPs, and scalable systems that help businesses operate faster and grow smarter.
+                                    I build institutional and product-grade systems with React, Next.js, TypeScript and Node — now engineering AI-powered applications.
                                 </h4>
                                 <div className="sec-1-home-4__btns d-flex flex-wrap gap-3">
-                                    <AtBtn href="/services-2">
-                                        <span className="text-1">EXPLORE SERVICES</span>
-                                        <span className="text-2">EXPLORE SERVICES</span>
+                                    <AtBtn href="#projects">
+                                        <span className="text-1">VIEW PROJECTS</span>
+                                        <span className="text-2">VIEW PROJECTS</span>
                                     </AtBtn>
-                                    <AtBtn href="/portfolio-3">
-                                        <span className="text-1">VIEW CASE STUDIES</span>
-                                        <span className="text-2">VIEW CASE STUDIES</span>
+                                    <AtBtn href="#contact">
+                                        <span className="text-1">GET IN TOUCH</span>
+                                        <span className="text-2">GET IN TOUCH</span>
                                     </AtBtn>
                                 </div>
                             </div>
@@ -113,7 +116,7 @@ export default function Section1() {
                                         <div key={i} className="sec-1-home-4__card rounded-3 overflow-hidden">
                                             <img
                                                 src={src}
-                                                alt="Klarus AI"
+                                                alt={SITE.name}
                                                 width={280}
                                                 height={200}
                                                 className="img-cover w-100 h-100" loading="lazy" />
@@ -133,10 +136,7 @@ export default function Section1() {
 
                         <div className="sec-1-home-4__footer pt-60 pt-lg-8 mt-5 mt-lg-8">
                             <h2 className="sec-1-home-4__brand fz-200 text-white mb-4 text-scale-anim">
-                                Klarus AI
-                                <span className="sec-1-home-4__brand-suffix">
-                                    <sup>®</sup>
-                                </span>
+                                {SITE.name}
                             </h2>
                             <div className="container p-relative z-index-2">
                                 <div className="row">

@@ -1,15 +1,15 @@
-import { NavLink } from "react-router-dom";
 import { MainMenuRootList } from "@/shared/mobile-menu/MobileMenuCloneContext";
+import { anchorClickHandler } from "@/shared/utils/scrollTo";
 
 type Item = { to: string; label: string };
 
 const MENU_LINKS: Item[] = [
-  { to: "/index-16", label: "Home" },
-  { to: "/about-3", label: "About Me" },
-  { to: "/services-2", label: "Services" },
-  { to: "/portfolio-3", label: "Portfolio" },
-  { to: "/archive-4", label: "Blog" },
-  { to: "/contact-2", label: "Contact" },
+  { to: "#home", label: "Home" },
+  { to: "#about", label: "About" },
+  { to: "#skills", label: "Skills" },
+  { to: "#experience", label: "Experience" },
+  { to: "#projects", label: "Projects" },
+  { to: "#contact", label: "Contact" },
 ];
 
 function LinkSwap({ label }: { label: string }) {
@@ -23,9 +23,9 @@ function LinkSwap({ label }: { label: string }) {
 
 function MenuLink({ to, label }: Item) {
   return (
-    <NavLink to={to} className={({ isActive }) => (isActive ? "active" : undefined)}>
+    <a href={to} onClick={(e) => anchorClickHandler(e, to)}>
       <LinkSwap label={label} />
-    </NavLink>
+    </a>
   );
 }
 

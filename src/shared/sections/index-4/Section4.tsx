@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import PortfolioCard3 from "@/shared/cards/PortfolioCard3";
-import OdometerCounter from "@/shared/elements/OdometerCounter";
 import RevealText from "@/shared/effects/RevealText";
+import { SITE } from "@/config/site";
 
-// Home 4 Section 4 - Case Studies + Award + Trusted by
+// Home 4 Section 4 - Projects + About
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -29,15 +29,6 @@ const PLUS_ICON = (
     </svg>
 );
 
-const PLAY_ICON = (
-    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="44" viewBox="0 0 35 44" fill="none">
-        <path
-            d="M6.40193e-06 5.72002V38.28C6.40193e-06 40.7629 2.76819 42.2714 4.90001 40.92L30.8 24.64C31.2534 24.3566 31.6269 23.9644 31.8858 23.5001C32.1446 23.0358 32.2803 22.5144 32.2803 21.9843C32.2803 21.4543 32.1446 20.9328 31.8858 20.4685C31.6269 20.0042 31.2534 19.612 30.8 19.3286L4.90001 3.08002C4.42009 2.77341 3.86529 2.60044 3.29413 2.57934C2.72298 2.55824 2.15665 2.6898 1.65488 2.96014C1.15312 3.23048 0.734523 3.62957 0.443259 4.11532C0.151995 4.60107 -0.00114111 5.15546 6.40193e-06 5.72002Z"
-            fill="#FEFEFE"
-        />
-    </svg>
-);
-
 const DIAMOND_ICON = (
     <svg xmlns="http://www.w3.org/2000/svg" width="83" height="83" viewBox="0 0 83 83" fill="none">
         <path
@@ -50,61 +41,50 @@ const DIAMOND_ICON = (
 );
 
 const FEATURED_TAGS = [
-    "AI Application",
-    "Data Pipelines",
-    "Enterprise Systems",
-    "Experimental",
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "NextAuth & RBAC",
 ];
 
 const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/pages/img-87.webp",
-        title: "Smart Automation",
-        metricPrefix: "+",
-        metricValue: "30",
-        metricLabel: "Operational Speed",
-        tags: ["AI Models", "Deployment", "Scalability", "Engineering"],
+        img: "/assets/imgs/placeholder/project-card.svg",
+        title: "Performance Management System",
+        description: "Internal PMS for University of Lahore staff — review cycles, goals and evaluations used across the organization.",
+        tags: ["React", "Node & Express", "MySQL", "RBAC"],
     },
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/pages/img-88.webp",
-        title: "Data Intelligence",
-        metricPrefix: "-",
-        metricValue: "20",
-        metricLabel: "Planning Risk",
-        tags: ["Decision Systems", "Analytics", "Systems", "Engineering"],
+        img: "/assets/imgs/placeholder/project-card.svg",
+        title: "Research & Ethical Approval System",
+        description: "Workflow system for research submissions, reviews and ethical approvals at University of Lahore.",
+        tags: ["Next.js", "PostgreSQL", "NextAuth"],
     },
-];
-
-type Brand = { src: string; width: number; height: number };
-
-const BRANDS: Brand[] = [
-    { src: "/assets/imgs/template/logo/1.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/2.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/3.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/4.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/5.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/6.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/7.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/8.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/9.png", width: 120, height: 40 },
-    { src: "/assets/imgs/template/logo/10.png", width: 120, height: 40 },
+    {
+        classList: "col-lg-12",
+        link: "#",
+        img: "/assets/imgs/placeholder/project-wide.svg",
+        title: "Programmers Squad — Company Portfolio Site",
+        description: "Company portfolio site designed and built end-to-end during my time at Programmers Squad.",
+        tags: ["Next.js", "Tailwind CSS"],
+    },
 ];
 
 export default function Section4() {
     return (
-        <div className="container-2200 bg-neutral-50 pt-30">
+        <div className="container-2200 bg-neutral-50 pt-30" id="projects">
             <section className="sec-4-home-4 pt-100 pb-100 rounded-5 mx-lg-3 mx-2 fix p-relative bg-neutral-0 border-100">
                 <div className="container">
                     <div className="row align-items-end g-4">
                         <div className="col-xxl-6 col-lg-6">
                             <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
                                 <span className="text-uppercase">
-                                    <span className="text-1">CASE STUDIES</span>
-                                    <span className="text-2">CASE STUDIES</span>
+                                    <span className="text-1">PROJECTS</span>
+                                    <span className="text-2">PROJECTS</span>
                                 </span>
                                 <i>
                                     {ARROW_SVG}
@@ -112,7 +92,7 @@ export default function Section4() {
                                 </i>
                             </span>
                             <h3 className="reveal-text mb-0">
-                                <RevealText>Real-world AI solutions with measurable impact</RevealText>
+                                <RevealText>Systems I've designed, built and shipped</RevealText>
                             </h3>
                         </div>
                         <div className="col-lg-3 ms-auto d-flex justify-content-lg-end">
@@ -122,15 +102,15 @@ export default function Section4() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <Link className="at-btn-circle" to="/portfolio-3">
+                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
                                     {ARROW_CIRCLE}
-                                </Link>
-                                <Link className="at-btn z-index-1" to="/portfolio-3">
-                                    View All Projects
-                                </Link>
-                                <Link className="at-btn-circle" to="/portfolio-3">
+                                </a>
+                                <a className="at-btn z-index-1" href={SITE.github} target="_blank" rel="noopener noreferrer">
+                                    View GitHub
+                                </a>
+                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
                                     {ARROW_CIRCLE}
-                                </Link>
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -142,36 +122,17 @@ export default function Section4() {
                             <div className="card_case__studies-list">
                                 <div className="card_case__studies-card">
                                     <div className="card_case__studies-left">
-                                        <span className="card_case__studies-featured-tag">Featured case</span>
+                                        <span className="card_case__studies-featured-tag">Featured project</span>
                                         <h4 className="card_case__studies-title">
                                             <Link to="#">
-                                                AI-Driven Demand <br /> Forecasting System
+                                                University of Lahore <br /> Alumni Portal
                                             </Link>
                                         </h4>
                                         <p className="card_case__studies-desc">
-                                            We built an intelligent forecasting platform that helps enterprises
-                                            predict demand, optimize inventory, and reduce operational risk using
-                                            real-time data and machine learning models.
+                                            Institutional alumni portal for the University of Lahore — registrations,
+                                            profiles and engagement workflows used across the organization, with
+                                            Google SSO and JWT/NextAuth authentication and role-based access control.
                                         </p>
-                                        <div className="card_case__studies-metrics">
-                                            <div className="card_case__studies-metric">
-                                                <h4 className="card_case__studies-metric-value mb-0">
-                                                    <OdometerCounter count={72} prefix="+" suffix="%" />
-                                                </h4>
-                                                <span className="card_case__studies-metric-label">
-                                                    Planning Efficiency
-                                                </span>
-                                            </div>
-                                            <div className="card_case__studies-metric-divider" />
-                                            <div className="card_case__studies-metric">
-                                                <h4 className="card_case__studies-metric-value mb-0">
-                                                    <OdometerCounter count={18} prefix="-" suffix="%" />
-                                                </h4>
-                                                <span className="card_case__studies-metric-label">
-                                                    Inventory Cost
-                                                </span>
-                                            </div>
-                                        </div>
                                         <div className="d-flex align-items-end justify-content-between mt-auto pt-50">
                                             <div className="card_case__studies-tags">
                                                 {FEATURED_TAGS.map((tag) => (
@@ -190,21 +151,12 @@ export default function Section4() {
                                         <div className="card_case__studies-thumb anim-zoomin">
                                             <Link to="#">
                                                 <img
-                                                    src="/assets/imgs/pages/img-86.webp"
-                                                    alt="AI-Driven Demand Forecasting System"
+                                                    src="/assets/imgs/placeholder/project-wide.svg"
+                                                    alt="University of Lahore Alumni Portal"
                                                     width={800}
                                                     height={500}
                                                     className="w-100 h-100" loading="lazy" />
                                             </Link>
-                                            <div className="card_case__studies-play p-relative postbox-play-btn">
-                                                <a
-                                                    className="popup-video size-100"
-                                                    href="https://www.youtube.com/watch?v=VCPGMjCW0is"
-                                                    target="_blank"
-                                                >
-                                                    <span className="text-white">{PLAY_ICON}</span>
-                                                </a>
-                                            </div>
                                         </div>
                                     </div>
                                 </div>
@@ -218,56 +170,28 @@ export default function Section4() {
                                 link={card.link}
                                 img={card.img}
                                 title={card.title}
-                                metricPrefix={card.metricPrefix}
-                                metricValue={card.metricValue}
-                                metricLabel={card.metricLabel}
+                                description={card.description}
                                 tags={card.tags}
                             />
                         ))}
                     </div>
                 </div>
 
-                <div className="container pt-120">
+                <div className="container pt-120" id="about">
                     <div className="row g-5">
-                        <div className="col-lg-6 col-12">
+                        <div className="col-lg-10 col-12">
                             <div className="award-description d-flex gap-5 pe-lg-5">
                                 <div className="icon">{DIAMOND_ICON}</div>
                                 <div className="content">
                                     <h5 className="revert-text mb-0 reveal-text">
                                         <RevealText>
-                                            Klarus builds automation systems, MVPs, and scalable digital solutions.
-                                            We combine strategy, development, and integrations to help businesses
-                                            launch faster and scale smarter.
+                                            I'm {SITE.name}, a full-stack web developer in {SITE.location}. I build
+                                            institutional and product-grade systems with React, Next.js, TypeScript
+                                            and Node/Express — solid fundamentals first: SQL, APIs, HTTP, system
+                                            design and async JavaScript — now applied to AI-powered applications.
                                         </RevealText>
                                     </h5>
                                 </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-6">
-                            <span className="neutral-500 fw-600 text-uppercase">trusted by</span>
-                            <div className="d-flex align-items-center flex-wrap gap-lg-5 gap-4 mb-40 pt-30">
-                                {BRANDS.slice(0, 5).map((brand, i) => (
-                                    <div key={i} className="brand">
-                                        <img
-                                            src={brand.src}
-                                            alt={`Client ${i + 1}`}
-                                            width={brand.width}
-                                            height={brand.height}
-                                            style={{ height: 32, width: "auto" }} loading="lazy" />
-                                    </div>
-                                ))}
-                            </div>
-                            <div className="d-flex align-items-center flex-wrap gap-lg-5 gap-4">
-                                {BRANDS.slice(5, 10).map((brand, i) => (
-                                    <div key={i} className="brand">
-                                        <img
-                                            src={brand.src}
-                                            alt={`Client ${i + 6}`}
-                                            width={brand.width}
-                                            height={brand.height}
-                                            style={{ height: 32, width: "auto" }} loading="lazy" />
-                                    </div>
-                                ))}
                             </div>
                         </div>
                     </div>

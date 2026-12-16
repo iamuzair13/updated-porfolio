@@ -1,5 +1,6 @@
-import { Link } from "react-router-dom";
 import RevealText from "@/shared/effects/RevealText";
+import { SITE } from "@/config/site";
+import { anchorClickHandler } from "@/shared/utils/scrollTo";
 
 const ARROW_SVG = (
   <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -20,25 +21,25 @@ const SOCIAL_ARROW = (
 );
 
 const FOOTER_SERVICES = [
-  "AI Automations",
-  "MVP Development",
-  "CRM Integrations",
-  "Launch & Scale",
+  "React & Next.js",
+  "Node & Express",
+  "PostgreSQL",
+  "AI Applications",
 ];
 
 const SOCIAL_LINKS = [
-  { label: "Instagram", href: "https://www.instagram.com/klarus.ai/" },
-  { label: "Upwork", href: "https://www.upwork.com/freelancers/~017655f3515038fc66" },
+  { label: "LinkedIn", href: SITE.linkedin },
+  { label: "GitHub", href: SITE.github },
 ] as const;
 
 
 
 const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about-1" },
-  { label: "Works", href: "/portfolio-1" },
-  { label: "Blog", href: "/archive-1" },
-  { label: "Contact", href: "/contact-1" },
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
 ] as const;
 
 
@@ -59,7 +60,7 @@ function FooterServiceTag({ label }: { label: string }) {
 
 export default function Footer1() {
   return (
-    <footer className="container-2200">
+    <footer className="container-2200" id="contact">
       <div className="at-footer-area mp-footer-style pt-60 bg-neutral-950 rounded-5 mx-lg-3 mx-2 changeless">
         <div className="container">
           <div className="row g-5">
@@ -67,8 +68,8 @@ export default function Footer1() {
               <div className="d-flex flex-wrap align-items-start gap-4">
                 <img
                   className="mt-5"
-                  src="/assets/imgs/template/logo/logo-footer-dark.png"
-                  alt="The AI Folks"
+                  src="/assets/imgs/placeholder/avatar.svg"
+                  alt={SITE.name}
                   height={50}
                   style={{ width: "auto", height: "50px" }}
                   loading="lazy"
@@ -81,18 +82,18 @@ export default function Footer1() {
                     </RevealText>
                   </h4>
                   <p className="mb-0">
-                    AI automation, MVP development, integrations, <br />
-                    and scalable product systems for modern teams.
+                    Full-stack web development — React, Next.js, Node <br />
+                    and PostgreSQL. Now building AI-powered applications.
                   </p>
                 </div>
               </div>
             </div>
             <div className="col-xxl-3 col-lg-5 col-md-8 ms-lg-auto text-lg-end">
               <div className="at-footer-title-wrap">
-                <h6 className="text-white">+1 (437) 879-4050</h6>
+                <h6 className="text-white">{SITE.location}</h6>
                 <h4 className="text-white text-decoration-underline text-wrap">
-                  <a href="mailto:info@klarus.io" className="text-white text-decoration-underline">
-                    info@klarus.io
+                  <a href={`mailto:${SITE.email}`} className="text-white text-decoration-underline">
+                    {SITE.email}
                   </a>
                 </h4>
                 <div className="at-footer-widget at-footer-link pt-50">
@@ -123,7 +124,7 @@ export default function Footer1() {
                     <ul>
                       {NAV_LINKS.map(({ label, href }) => (
                         <li key={label} className="mb-15">
-                          <Link to={href}>{label}</Link>
+                          <a href={href} onClick={(e) => anchorClickHandler(e, href)}>{label}</a>
                         </li>
                       ))}
                     </ul>
@@ -135,7 +136,7 @@ export default function Footer1() {
               </div>
               <div className="col-xxl-9 col-lg-8 col-12 text-lg-end">
                 <h1 className="fz-160 common-white mb-0 text-scale-anim">
-                  Klarus AI<sup className="fz-80 fw-400">®</sup>
+                  {SITE.name}
                 </h1>
               </div>
             </div>
@@ -145,7 +146,7 @@ export default function Footer1() {
             <div className="row align-items-center g-3">
               <div className="col-lg-2">
                 <div className="at-footer-copyright-wrap text">
-                  <span className="at-footer-copyright">Klarus © 2026 </span>
+                  <span className="at-footer-copyright">{SITE.name} © 2026 </span>
                 </div>
               </div>
               <div className="col-lg-8">
@@ -159,7 +160,7 @@ export default function Footer1() {
               </div>
               <div className="col-lg-2">
                 <div className="at-footer-copyright-wrap text-lg-end">
-                  <span className="at-footer-copyright">[ Since 2012 ]</span>
+                  <span className="at-footer-copyright">[ Est. 2024 ]</span>
                 </div>
               </div>
             </div>

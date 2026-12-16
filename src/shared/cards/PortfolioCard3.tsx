@@ -13,9 +13,10 @@ export type PortfolioCard3Props = {
     link: string;
     img: string;
     title: string;
-    metricPrefix: string;
-    metricValue: string;
-    metricLabel: string;
+    description?: string;
+    metricPrefix?: string;
+    metricValue?: string;
+    metricLabel?: string;
     tags: string[];
 };
 
@@ -25,6 +26,7 @@ export default function PortfolioCard3({
     link,
     img,
     title,
+    description,
     metricPrefix,
     metricValue,
     metricLabel,
@@ -45,16 +47,18 @@ export default function PortfolioCard3({
                             height={400}
                             className="w-100 h-100 img-cover" loading="lazy" />
                     </Link>
-                    <div className="card_case__studies-metric-overlay">
-                        <h4 className="card_case__studies-metric-value mb-0">
-                            <OdometerCounter
-                                count={Number(metricValue) || 0}
-                                prefix={metricPrefix}
-                                suffix="%"
-                            />
-                        </h4>
-                        <span className="card_case__studies-metric-label">{metricLabel}</span>
-                    </div>
+                    {metricValue ? (
+                        <div className="card_case__studies-metric-overlay">
+                            <h4 className="card_case__studies-metric-value mb-0">
+                                <OdometerCounter
+                                    count={Number(metricValue) || 0}
+                                    prefix={metricPrefix}
+                                    suffix="%"
+                                />
+                            </h4>
+                            <span className="card_case__studies-metric-label">{metricLabel}</span>
+                        </div>
+                    ) : null}
                     <div className="card_case__studies-tags-overlay">
                         {tags.map((tag) => (
                             <Link key={tag} to="#" className="card_case__studies-tag">
@@ -64,9 +68,12 @@ export default function PortfolioCard3({
                     </div>
                 </div>
                 <div className="card_case__studies-footer mt-10">
-                    <h5 className="card_case__studies-footer-title">
-                        <Link to={link}>{title}</Link>
-                    </h5>
+                    <div>
+                        <h5 className="card_case__studies-footer-title">
+                            <Link to={link}>{title}</Link>
+                        </h5>
+                        {description ? <p className="card_case__studies-desc mb-0">{description}</p> : null}
+                    </div>
                     <Link to={link} className="card_case__studies-link text-white">
                         <span className="text-white text-nowrap">View case</span>
                         {PLUS_ICON}

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import MainMenu from "@/shared/MainMenu";
 import Topbar from "./Topbar";
+import { SITE } from "@/config/site";
 
 export default function Header4() {
   return (
@@ -16,8 +17,8 @@ export default function Header4() {
                   <div className="at-header-logo">
                     <Link to="">
                       <img
-                        src="/assets/imgs/template/logo/logo-nav-light.png"
-                        alt="The AI Folks"
+                        src="/assets/imgs/placeholder/avatar.svg"
+                        alt={SITE.name}
                         height={36}
                         style={{ width: "auto", height: "36px" }}
                         loading="lazy"

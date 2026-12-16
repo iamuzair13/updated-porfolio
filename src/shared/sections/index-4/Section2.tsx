@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import RevealText from "@/shared/effects/RevealText";
+import { SITE } from "@/config/site";
 
-// Home 4 Section 2 - What we offer / Services
+// Home 4 Section 2 - What I do / Skills
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -11,14 +12,6 @@ const ARROW_SVG = (
         />
     </svg>
 );
-
-const AVATARS = [
-    "/assets/imgs/template/avatar/avatar-10.webp",
-    "/assets/imgs/template/avatar/avatar-11.webp",
-    "/assets/imgs/template/avatar/avatar-12.webp",
-    "/assets/imgs/template/avatar/avatar-13.webp",
-    "/assets/imgs/template/avatar/avatar-14.webp",
-];
 
 const QUOTE_SVG = (
     <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
@@ -75,53 +68,53 @@ const ICON_BUILD = (
 const SERVICES = [
     {
         type: "card-1",
-        background: "/assets/imgs/pages/img-76.webp",
+        background: "/assets/imgs/placeholder/project-card.svg",
         icon: ICON_STRATEGY,
-        title: "Automations & Integrations",
-        description: "We connect tools, automate workflows, and reduce manual work through smart, scalable automation systems.",
+        title: "Frontend",
+        description: "React, Next.js, TypeScript and Tailwind CSS — clean, maintainable interfaces.",
         textWhite: true,
     },
     {
         type: "card-2",
-        img: "/assets/imgs/pages/img-77.webp",
+        img: "/assets/imgs/placeholder/project-card.svg",
         imgPosition: "bottom",
         icon: ICON_DESIGN,
-        title: "MVP Development",
-        description: "We turn ideas into functional MVPs with clean architecture, fast execution, and product-focused development.",
+        title: "Backend & APIs",
+        description: "Node.js, Express, REST APIs and direct SQL with pg for fast, explicit data access.",
         textWhite: false,
     },
     {
         type: "card-3",
-        imgTop: "/assets/imgs/pages/img-78.webp",
-        imgBottom: "/assets/imgs/pages/img-79.webp",
+        imgTop: "/assets/imgs/placeholder/project-card.svg",
+        imgBottom: "/assets/imgs/placeholder/project-card.svg",
         icon: ICON_NETWORK,
-        title: "Network Integration",
-        description: "From on-premise to cloud environments, we ensure seamless communication, scalability, and operational stability.",
+        title: "Data, Auth & Security",
+        description: "PostgreSQL, MySQL, Supabase. NextAuth, JWT, Google SSO, SAP auth and RBAC.",
         textWhite: true,
     },
     {
         type: "card-2",
-        img: "/assets/imgs/pages/img-80.webp",
+        img: "/assets/imgs/placeholder/project-card.svg",
         imgPosition: "bottom",
         contentPosition: "top-50",
         icon: ICON_BUILD,
-        title: "Launch & Scale",
-        description: "We help launch, optimize, and scale digital products with performance, reliability, and long-term growth in mind.",
+        title: "Ship & Operate",
+        description: "Git, Vercel, Plesk and PM2 deployments, Playwright, Sentry — plus AI-assisted dev with Cursor, Windsurf, Devin and MCP tooling.",
         textWhite: false,
     },
 ];
 
 export default function Section2() {
     return (
-        <div className="bg-neutral-50">
+        <div className="bg-neutral-50" id="skills">
             <section className="sec-2-home-4 portfolio-area pt-80 pb-80 fix">
                 <div className="container">
                     <div className="row pb-60">
                         <div className="col-lg-2 col-md-3">
                             <span className="at-btn common-black bg-transparent mb-10 rounded-0 p-0">
                                 <span className="text-uppercase">
-                                    <span className="text-1">what we offer</span>
-                                    <span className="text-2">what we offer</span>
+                                    <span className="text-1">what i do</span>
+                                    <span className="text-2">what i do</span>
                                 </span>
                                 <i>
                                     {ARROW_SVG}
@@ -131,7 +124,7 @@ export default function Section2() {
                             <div className="pt-40 ps-5 d-none d-md-block">
                                 <img
                                     src="/assets/imgs/pages/img-gemstone.webp"
-                                    alt="Klarus AI"
+                                    alt=""
                                     width={78}
                                     height={110}
                                     className="portfolio-text"
@@ -141,29 +134,15 @@ export default function Section2() {
                         <div className="col-lg-6 col-md-9">
                             <h3 className="reveal-text lh-1">
                                 <RevealText>
-                                    Building AI automations, scalable MVPs, and integrated systems.
+                                    From interface to database to deployment — full-stack, end to end.
                                 </RevealText>
                             </h3>
                         </div>
                         <div className="col-lg-3 col-md-6 ms-auto mt-md-0 mt-4">
-                            <ul className="list-unstyled navigation-section-10">
-                                {AVATARS.map((src, i) => (
-                                    <li key={i}>
-                                        <div className="icon-shape size-60 rounded-2 fix">
-                                            <img
-                                                src={src}
-                                                alt="Klarus AI"
-                                                width={60}
-                                                height={60}
-                                                className="img-cover w-100 h-100" loading="lazy" />
-                                        </div>
-                                    </li>
-                                ))}
-                            </ul>
-                            <div className="d-flex gap-3 pt-30">
+                            <div className="d-flex gap-3">
                                 <div>{QUOTE_SVG}</div>
                                 <span className="neutral-900">
-                                    We design intelligent systems that help businesses think, decide, and scale faster.
+                                    Solid fundamentals first — SQL, HTTP, APIs, system design, async JavaScript. Currently learning Python and AI/LLM application development.
                                 </span>
                             </div>
                         </div>
@@ -197,7 +176,7 @@ export default function Section2() {
                                         <Link to="#" className="p-absolute top-0 left-0">
                                             <img
                                                 src={service.imgTop!}
-                                                alt="Klarus AI"
+                                                alt=""
                                                 width={400}
                                                 height={300}
                                                 className="img-cover w-100 h-100" loading="lazy" />
@@ -205,7 +184,7 @@ export default function Section2() {
                                         <Link to="#" className="p-absolute bottom-0 start-0 end-0">
                                             <img
                                                 src={service.imgBottom!}
-                                                alt="Klarus AI"
+                                                alt=""
                                                 width={400}
                                                 height={300}
                                                 className="img-cover w-100 h-100" loading="lazy" />
@@ -225,7 +204,7 @@ export default function Section2() {
                                         <Link to="#" className="p-absolute bottom-0 start-0 end-0">
                                             <img
                                                 src={service.img!}
-                                                alt="Klarus AI"
+                                                alt=""
                                                 width={400}
                                                 height={300}
                                                 className="img-cover w-100 h-100" loading="lazy" />

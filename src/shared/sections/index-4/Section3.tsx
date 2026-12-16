@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
 import RevealText from "@/shared/effects/RevealText";
+import { anchorClickHandler } from "@/shared/utils/scrollTo";
 
-// Home 4 Section 3 - How we work / Process cards
+// Home 4 Section 3 - Experience / Education
 
 const ARROW_SVG = (
     <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -26,31 +26,31 @@ const PROCESS_CARDS = [
         cardClass: "card-1",
         pillClass: "card__process-pill--1",
         num: "01",
-        title: "Discover & Diagnose",
+        title: "University of Lahore",
         description:
-            "We analyze your market, audience, data, and existing performance to uncover real growth opportunities.",
+            "Full Stack Web Developer — Oct 2025 to present. Institutional systems used across the university: Alumni Portal, Performance Management, and Research / Ethical Approval. Google SSO, SAP auth, JWT/NextAuth, RBAC, SMTP flows, PostgreSQL/MySQL, Plesk + PM2.",
     },
     {
         cardClass: "card-2",
         pillClass: "card__process-pill--2",
         num: "02",
-        title: "Strategy & Plan",
+        title: "Programmers Squad",
         description:
-            "We craft data-driven strategies tailored to your goals, ensuring every decision is backed by insights.",
+            "Full Stack Web Developer — May to Oct 2025. Started as an intern and grew from React to Next.js to full-stack; built admin panels and the company portfolio site.",
     },
     {
         cardClass: "card-3",
         pillClass: "card__process-pill--3",
         num: "03",
-        title: "Execute & Optimize",
-        description: "We implement with precision and continuously optimize to maximize impact and ROI.",
+        title: "Webhivez Institute",
+        description: "Junior Web Developer — Jun to Oct 2024. Elementor and Webflow sites, content and data tasks.",
     },
     {
         cardClass: "card-4",
         pillClass: "card__process-pill--4",
         num: "04",
-        title: "Scale & Sustain",
-        description: "We help you scale what works and build sustainable systems for long-term growth.",
+        title: "Education",
+        description: "BS Information Technology — Bahauddin Zakariya University. Completed 2024, CGPA 3.49.",
     },
 ];
 
@@ -67,7 +67,7 @@ const QUOTE_ICON = (
 
 export default function Section3() {
     return (
-        <div className="container-2200 bg-neutral-50">
+        <div className="container-2200 bg-neutral-50" id="experience">
             <section className="sec-3-home-4 pt-130 rounded-5 mx-lg-3 mx-2 fix p-relative bg-neutral-0">
                 {/* Background grid */}
                 <div className="position-absolute w-100 h-100 d-grid top-0 md:grid-cols-7 gap-0 z-0 opacity-10">
@@ -93,8 +93,8 @@ export default function Section3() {
                         <div className="col-lg-6 col-md-10">
                             <span className="at-btn common-black text-uppercase bg-transparent mb-10 rounded-0 p-0">
                                 <span className="text-uppercase">
-                                    <span className="text-1">HOW WE WORK</span>
-                                    <span className="text-2">HOW WE WORK</span>
+                                    <span className="text-1">EXPERIENCE</span>
+                                    <span className="text-2">EXPERIENCE</span>
                                 </span>
                                 <i>
                                     {ARROW_SVG}
@@ -103,7 +103,7 @@ export default function Section3() {
                             </span>
                             <h3 className="reveal-text mb-0">
                                 <RevealText>
-                                    A structured process built for real-world impact
+                                    Where I've worked — and what I built there
                                 </RevealText>
                             </h3>
                         </div>
@@ -114,15 +114,15 @@ export default function Section3() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <Link className="at-btn-circle" to="/contact-2">
+                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
                                     {ARROW_CIRCLE}
-                                </Link>
-                                <Link className="at-btn z-index-1" to="/contact-2">
-                                    Get a free quote
-                                </Link>
-                                <Link className="at-btn-circle" to="/contact-2">
+                                </a>
+                                <a className="at-btn z-index-1" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
+                                    Get in touch
+                                </a>
+                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
                                     {ARROW_CIRCLE}
-                                </Link>
+                                </a>
                             </div>
                         </div>
                     </div>
