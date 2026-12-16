@@ -19,14 +19,8 @@ import CharAnimEffect from "@/shared/effects/CharAnimEffect";
 import ScaleImageScrollEffect from "@/shared/effects/ScaleImageScrollEffect";
 import ThrowableEffect from "@/shared/effects/ThrowableEffect";
 import CarouselTickerEffect from "@/shared/effects/CarouselTickerEffect";
-import Home8Sec8PinEffect from "@/shared/effects/Home8Sec8PinEffect";
 import TextScrambleEffect from "@/shared/effects/TextScrambleEffect";
 import AnimZoominEffect from "@/shared/effects/AnimZoominEffect";
-import Home10Sec5PinEffect from "@/shared/effects/Home10Sec5PinEffect";
-import Home10Sec4PinEffect from "@/shared/effects/Home10Sec4PinEffect";
-import Home10Sec6PinEffect from "@/shared/effects/Home10Sec6PinEffect";
-import Home12Sec2StackEffect from "@/shared/effects/Home12Sec2StackEffect";
-import Home15Sec6FlipEffect from "@/shared/effects/Home15Sec6FlipEffect";
 import MagnificPopupEffect from "@/shared/effects/MagnificPopupEffect";
 import CursorTrailEffect from "@/shared/effects/CursorTrailEffect";
 
@@ -63,14 +57,8 @@ export default function GlobalEffects() {
       <CharAnimEffect key={`char-anim-${key}`} />
       <ThrowableEffect key={`throwable-${key}`} />
       <CarouselTickerEffect key={`carousel-ticker-${key}`} />
-      <Home8Sec8PinEffect key={`h8s8pin-${key}`} />
       <TextScrambleEffect key={`text-scramble-${key}`} />
       <AnimZoominEffect key={`anim-zoomin-${key}`} />
-      <Home10Sec4PinEffect key={`h10s4pin-${key}`} />
-      <Home10Sec5PinEffect key={`h10s5pin-${key}`} />
-      <Home10Sec6PinEffect key={`h10s6pin-${key}`} />
-      <Home12Sec2StackEffect key={`h12s2stack-${key}`} />
-      <Home15Sec6FlipEffect key={`h15s6flip-${key}`} />
       <MagnificPopupEffect key={`magnific-${key}`} />
       <CursorTrailEffect key={`cursor-trail-${key}`} />
     </>
