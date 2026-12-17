@@ -82,6 +82,22 @@ const PORTFOLIO_CARDS = [
         tags: ["Python", "AI", "Computer Vision"],
     },
     {
+        classList: "col-lg-6",
+        link: "#",
+        img: "/assets/imgs/placeholder/project-card.svg",
+        title: "Academy of Artificial Intelligence Website",
+        description: "Content-driven society website for AI researchers, educators and professionals, built with Next.js static export, typed content and MDX policies.",
+        tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    },
+    {
+        classList: "col-lg-6",
+        link: "#",
+        img: "/assets/imgs/placeholder/project-card.svg",
+        title: "BNA Furniture, Frontend and Dashboard",
+        description: "Furniture brand homepage and dashboard frontend with modern Next.js interface, data tables, forms and smooth motion design.",
+        tags: ["Next.js", "TypeScript", "React Query", "Drizzle ORM"],
+    },
+    {
         classList: "col-lg-12",
         link: "#",
         img: "/assets/imgs/placeholder/project-wide.svg",
