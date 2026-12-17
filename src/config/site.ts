@@ -9,6 +9,8 @@ export const SITE = {
     role: "Full Stack Web Developer",
     tagline: "Full Stack Web Developer — moving toward AI application engineering",
     location: "Lahore, Pakistan",
+    currentOrg: "University of Lahore",
+    currentPeriod: "Oct 2025 — Present",
     email: "uzair.works3@gmail.com",
     linkedin: "https://www.linkedin.com/in/i-uzair-shafqat",
     github: "https://github.com/iamuzair13",
