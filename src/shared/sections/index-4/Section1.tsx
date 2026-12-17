@@ -21,10 +21,10 @@ const TAG_ARROW_SVG = (
     </svg>
 );
 
-const CARDS_IMGS = [
-    "/Professional%20Headshot%20on%20Charcoal%20Background.png",
-    "/Screenshot%202026-12-17%20103046.png",
-    "/Screenshot%202026-12-17%20102951.png",
+const TECH_IMGS = [
+    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg", label: "React" },
+    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg", label: "Next.js" },
+    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg", label: "TypeScript" },
 ];
 
 const TAGS = [
@@ -111,15 +111,21 @@ export default function Section1() {
                                 </div>
                             </div>
                             <div className="col-xxl-4 col-lg-6 col-md-10 ms-lg-auto mt-lg-0 mt-4">
-                                <div className="sec-1-home-4__cards d-flex gap-3 mb-4">
-                                    {CARDS_IMGS.map((src, i) => (
-                                        <div key={i} className="sec-1-home-4__card rounded-3 overflow-hidden">
-                                            <img
-                                                src={src}
-                                                alt={SITE.name}
-                                                width={280}
-                                                height={200}
-                                                className="img-cover w-100 h-100" loading="lazy" />
+                                <div className="d-flex justify-content-center mb-4">
+                                    <img
+                                        src="/Professional%20Headshot%20on%20Charcoal%20Background.png"
+                                        alt={SITE.name}
+                                        width={420}
+                                        height={520}
+                                        className="rounded-4"
+                                        style={{ width: "min(420px, 100%)", height: "520px", objectFit: "cover", objectPosition: "center top", margin: "0 auto", display: "block" }}
+                                        loading="eager" />
+                                </div>
+                                <div className="d-flex gap-3 mb-4 justify-content-center">
+                                    {TECH_IMGS.map((tech) => (
+                                        <div key={tech.label} className="rounded-3 bg-white d-flex flex-column align-items-center justify-content-center" style={{ width: "130px", height: "130px", padding: "18px" }}>
+                                            <img src={tech.src} alt={tech.label} width={64} height={64} loading="lazy" />
+                                            <span className="mt-2 fw-600 text-dark">{tech.label}</span>
                                         </div>
                                     ))}
                                 </div>
