@@ -5,7 +5,7 @@
  * TODO: replace the YOUR_* placeholders with your real values.
  */
 export const SITE = {
-    name: "Muhammad Uzair Shafqat",
+    name: "Muhammad Uzair Shafqat ",
     role: "Full Stack Web Developer",
     tagline: "Full Stack Web Developer — moving toward AI application engineering",
     location: "Lahore, Pakistan",
