@@ -37134,3 +37134,41 @@ body.at-magic-cursor #magic-cursor {
   border-radius: 16px;
 }
 /*# sourceMappingURL=main.css.map */
+
+/*  hero-16 — Uzair personal hero (photo anchored to giant name)
+/*----------------------------------------*/
+.hero-16__photo {
+  position: absolute;
+  right: clamp(8px, 6vw, 140px);
+  bottom: 0;
+  z-index: 2;
+  width: min(32vw, 520px);
+  height: auto;
+  object-fit: contain;
+  object-position: bottom;
+  pointer-events: none;
+  user-select: none;
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .hero-16__photo {
+    width: min(38vw, 460px);
+  }
+}
+@media (max-width: 991.98px) {
+  .hero-16__photo {
+    position: static;
+    display: block;
+    width: min(400px, 88%);
+    margin: 0 auto 30px;
+    pointer-events: auto;
+  }
+}
+
+.hero-16__name {
+  padding-right: clamp(300px, 30vw, 560px);
+}
+@media (max-width: 991.98px) {
+  .hero-16__name {
+    padding-right: 0;
+  }
+}

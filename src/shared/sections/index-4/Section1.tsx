@@ -21,12 +21,6 @@ const TAG_ARROW_SVG = (
     </svg>
 );
 
-const TECH_IMGS = [
-    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg", label: "React" },
-    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg", label: "Next.js" },
-    { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg", label: "TypeScript" },
-];
-
 const TAGS = [
     "React & Next.js",
     "TypeScript",
@@ -111,24 +105,6 @@ export default function Section1() {
                                 </div>
                             </div>
                             <div className="col-xxl-4 col-lg-6 col-md-10 ms-lg-auto mt-lg-0 mt-4">
-                                <div className="d-flex justify-content-center mb-4">
-                                    <img
-                                        src="/uzair-cutout.webp"
-                                        alt={SITE.name}
-                                        width={420}
-                                        height={520}
-                                        
-                                        style={{ width: "min(520px, 100%)", height: "auto", objectFit: "contain", objectPosition: "center bottom", margin: "0 auto", display: "block" }}
-                                        loading="eager" />
-                                </div>
-                                <div className="d-flex gap-3 mb-4 justify-content-center">
-                                    {TECH_IMGS.map((tech) => (
-                                        <div key={tech.label} className="rounded-3 bg-white d-flex flex-column align-items-center justify-content-center" style={{ width: "130px", height: "130px", padding: "18px" }}>
-                                            <img src={tech.src} alt={tech.label} width={64} height={64} loading="lazy" />
-                                            <span className="mt-2 fw-600 text-dark">{tech.label}</span>
-                                        </div>
-                                    ))}
-                                </div>
                                 <div className="sec-1-home-4__tags d-flex flex-wrap gap-3 mt-40">
                                     {TAGS.map((tag, i) => (
                                         <Link key={i} to="#" className="sec-1-home-4__tag">
@@ -141,9 +117,19 @@ export default function Section1() {
                         </div>
 
                         <div className="sec-1-home-4__footer pt-60 pt-lg-8 mt-5 mt-lg-8">
-                            <h2 className="sec-1-home-4__brand fz-200 text-white mb-4 text-scale-anim">
-                                {SITE.name}
-                            </h2>
+                            <div className="p-relative">
+                                <img
+                                    className="hero-16__photo"
+                                    src="/uzair-cutout.webp"
+                                    alt={SITE.name}
+                                    width={420}
+                                    height={520}
+                                    loading="eager"
+                                />
+                                <h2 className="sec-1-home-4__brand hero-16__name fz-200 text-white mb-4 text-scale-anim">
+                                    {SITE.name}
+                                </h2>
+                            </div>
                             <div className="container p-relative z-index-2">
                                 <div className="row">
                                     {FOOTER_NAV.map((item, i) => (
