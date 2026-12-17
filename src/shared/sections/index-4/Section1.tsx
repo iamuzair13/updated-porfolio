@@ -112,14 +112,6 @@ export default function Section1() {
                                     ))}
                                 </div>
                             </div>
-                            <div className="col-xxl-4 col-lg-5 col-md-10 ms-lg-auto mt-lg-0 mt-4">
-                                <div className="hero-16__now d-inline-block">
-                                    <span className="hero-16__now-label d-block mb-10">Currently</span>
-                                    <p className="hero-16__now-role fw-600 text-white mb-1">{SITE.role}</p>
-                                    <p className="hero-16__now-org mb-1">{SITE.currentOrg}</p>
-                                    <span className="hero-16__now-period">{SITE.currentPeriod}</span>
-                                </div>
-                            </div>
                         </div>
 
                         <div className="sec-1-home-4__footer pt-60 pt-lg-8 mt-5 mt-lg-8">
