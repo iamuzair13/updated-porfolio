@@ -68,7 +68,7 @@ const ICON_BUILD = (
 const SERVICES = [
     {
         type: "card-1",
-        background: "/assets/imgs/skills/frontend.svg",
+        background: "/Screenshot%202026-12-17%20102951.png",
         icon: ICON_STRATEGY,
         title: "Frontend",
         description: "React, Next.js, TypeScript and Tailwind CSS — clean, maintainable interfaces.",
@@ -76,7 +76,7 @@ const SERVICES = [
     },
     {
         type: "card-2",
-        img: "/assets/imgs/skills/backend.svg",
+        img: "/Screenshot%202026-12-17%20103138.png",
         imgPosition: "bottom",
         icon: ICON_DESIGN,
         title: "Backend & APIs",
@@ -85,8 +85,8 @@ const SERVICES = [
     },
     {
         type: "card-3",
-        imgTop: "/assets/imgs/skills/data.svg",
-        imgBottom: "/assets/imgs/skills/data.svg",
+        imgTop: "/Screenshot%202026-12-17%20103109.png",
+        imgBottom: "/Screenshot%202026-12-17%20103109.png",
         icon: ICON_NETWORK,
         title: "Data, Auth & Security",
         description: "PostgreSQL, MySQL, Supabase. NextAuth, JWT, Google SSO, SAP auth and RBAC.",
@@ -94,7 +94,7 @@ const SERVICES = [
     },
     {
         type: "card-2",
-        img: "/assets/imgs/skills/ship.svg",
+        img: "/Screenshot%202026-12-17%20103018.png",
         imgPosition: "bottom",
         contentPosition: "top-50",
         icon: ICON_BUILD,

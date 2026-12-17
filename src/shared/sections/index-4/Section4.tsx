@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import PortfolioCard3 from "@/shared/cards/PortfolioCard3";
 import RevealText from "@/shared/effects/RevealText";
 import { SITE } from "@/config/site";
+import { anchorClickHandler } from "@/shared/utils/scrollTo";
 
 // Home 4 Section 4 - Projects + About
 
@@ -51,7 +52,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/projects/pms.svg",
+        img: "/Screenshot%202026-12-17%20103109.png",
         title: "Performance Management System",
         description: "Internal PMS for University of Lahore staff — review cycles, goals and evaluations used across the organization.",
         tags: ["React", "Node & Express", "MySQL", "RBAC"],
@@ -59,7 +60,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "https://github.com/iamuzair13/Ethical-Approval",
-        img: "/assets/imgs/projects/ireb.svg",
+        img: "/Screenshot%202026-12-17%20103138.png",
         title: "Research & Ethical Approval System (IREB)",
         description: "Workflow system for research submissions, reviews and ethical approvals at University of Lahore.",
         tags: ["Next.js", "PostgreSQL", "NextAuth"],
@@ -83,7 +84,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/projects/ai-academy.svg",
+        img: "/Screenshot%202026-12-17%20103018.png",
         title: "Academy of Artificial Intelligence Website",
         description: "Content-driven society website for AI researchers, educators and professionals, built with Next.js static export, typed content and MDX policies.",
         tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
@@ -91,7 +92,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/projects/bna-furniture.svg",
+        img: "/Screenshot%202026-12-17%20102951.png",
         title: "BNA Furniture, Frontend and Dashboard",
         description: "Furniture brand homepage and dashboard frontend with modern Next.js interface, data tables, forms and smooth motion design.",
         tags: ["Next.js", "TypeScript", "React Query", "Drizzle ORM"],
@@ -134,13 +135,13 @@ export default function Section4() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
+                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
                                     {ARROW_CIRCLE}
                                 </a>
-                                <a className="at-btn z-index-1" href={SITE.github} target="_blank" rel="noopener noreferrer">
-                                    View GitHub
+                                <a className="at-btn z-index-1" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
+                                    Get in Touch
                                 </a>
-                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
+                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
                                     {ARROW_CIRCLE}
                                 </a>
                             </div>
@@ -183,7 +184,7 @@ export default function Section4() {
                                         <div className="card_case__studies-thumb anim-zoomin">
                                             <Link to="#">
                                                 <img
-                                                    src="/assets/imgs/projects/alumni-portal.svg"
+                                                    src="/Screenshot%202026-12-17%20103046.png"
                                                     alt="University of Lahore Alumni Portal"
                                                     width={800}
                                                     height={500}
