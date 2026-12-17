@@ -52,7 +52,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/Screenshot%202026-12-17%20103109.png",
+        img: "/Screenshot%202026-12-17%20103109.webp",
         title: "Performance Management System",
         description: "Internal PMS for University of Lahore staff — review cycles, goals and evaluations used across the organization.",
         tags: ["React", "Node & Express", "MySQL", "RBAC"],
@@ -60,7 +60,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "https://github.com/iamuzair13/Ethical-Approval",
-        img: "/Screenshot%202026-12-17%20103138.png",
+        img: "/Screenshot%202026-12-17%20103138.webp",
         title: "Research & Ethical Approval System (IREB)",
         description: "Workflow system for research submissions, reviews and ethical approvals at University of Lahore.",
         tags: ["Next.js", "PostgreSQL", "NextAuth"],
@@ -84,7 +84,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/Screenshot%202026-12-17%20103018.png",
+        img: "/Screenshot%202026-12-17%20103018.webp",
         title: "Academy of Artificial Intelligence Website",
         description: "Content-driven society website for AI researchers, educators and professionals, built with Next.js static export, typed content and MDX policies.",
         tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
@@ -92,7 +92,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/Screenshot%202026-12-17%20102951.png",
+        img: "/Screenshot%202026-12-17%20102951.webp",
         title: "BNA Furniture, Frontend and Dashboard",
         description: "Furniture brand homepage and dashboard frontend with modern Next.js interface, data tables, forms and smooth motion design.",
         tags: ["Next.js", "TypeScript", "React Query", "Drizzle ORM"],
@@ -184,7 +184,7 @@ export default function Section4() {
                                         <div className="card_case__studies-thumb anim-zoomin">
                                             <Link to="#">
                                                 <img
-                                                    src="/Screenshot%202026-12-17%20103046.png"
+                                                    src="/Screenshot%202026-12-17%20103046.webp"
                                                     alt="University of Lahore Alumni Portal"
                                                     width={800}
                                                     height={500}

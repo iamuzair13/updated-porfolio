@@ -113,12 +113,12 @@ export default function Section1() {
                             <div className="col-xxl-4 col-lg-6 col-md-10 ms-lg-auto mt-lg-0 mt-4">
                                 <div className="d-flex justify-content-center mb-4">
                                     <img
-                                        src="/Professional%20Headshot%20on%20Charcoal%20Background.png"
+                                        src="/uzair-cutout.webp"
                                         alt={SITE.name}
                                         width={420}
                                         height={520}
-                                        className="rounded-4"
-                                        style={{ width: "min(420px, 100%)", height: "520px", objectFit: "cover", objectPosition: "center top", margin: "0 auto", display: "block" }}
+                                        
+                                        style={{ width: "min(520px, 100%)", height: "auto", objectFit: "contain", objectPosition: "center bottom", margin: "0 auto", display: "block" }}
                                         loading="eager" />
                                 </div>
                                 <div className="d-flex gap-3 mb-4 justify-content-center">
