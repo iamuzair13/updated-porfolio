@@ -22,9 +22,9 @@ const TAG_ARROW_SVG = (
 );
 
 const CARDS_IMGS = [
-    "/assets/imgs/placeholder/hero-card.svg",
-    "/assets/imgs/placeholder/hero-card.svg",
-    "/assets/imgs/placeholder/hero-card.svg",
+    "/assets/imgs/hero/hero-dashboard.svg",
+    "/assets/imgs/hero/hero-code.svg",
+    "/assets/imgs/hero/hero-ai.svg",
 ];
 
 const TAGS = [

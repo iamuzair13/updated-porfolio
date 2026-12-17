@@ -52,7 +52,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/pms.svg",
         title: "Performance Management System",
         description: "Internal PMS for University of Lahore staff — review cycles, goals and evaluations used across the organization.",
         tags: ["React", "Node & Express", "MySQL", "RBAC"],
@@ -60,7 +60,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "https://github.com/iamuzair13/Ethical-Approval",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/ireb.svg",
         title: "Research & Ethical Approval System (IREB)",
         description: "Workflow system for research submissions, reviews and ethical approvals at University of Lahore.",
         tags: ["Next.js", "PostgreSQL", "NextAuth"],
@@ -68,7 +68,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "https://github.com/iamuzair13/pgsqaf",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/pgsqaf.svg",
         title: "PG-SQAF, Postgraduate Quality Assurance Framework",
         description: "Next.js 15 platform for systematic evaluation, monitoring and reporting of postgraduate programme quality, with structured reviews and dashboards.",
         tags: ["Next.js 15", "TypeScript", "Tailwind CSS", "Radix UI"],
@@ -76,7 +76,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/ai-face.svg",
         title: "AI Face Detection System",
         description: "Final-year project built in Python for AI-based face detection, applying computer vision fundamentals to a working system.",
         tags: ["Python", "AI", "Computer Vision"],
@@ -84,7 +84,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/ai-academy.svg",
         title: "Academy of Artificial Intelligence Website",
         description: "Content-driven society website for AI researchers, educators and professionals, built with Next.js static export, typed content and MDX policies.",
         tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
@@ -92,7 +92,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-6",
         link: "#",
-        img: "/assets/imgs/placeholder/project-card.svg",
+        img: "/assets/imgs/projects/bna-furniture.svg",
         title: "BNA Furniture, Frontend and Dashboard",
         description: "Furniture brand homepage and dashboard frontend with modern Next.js interface, data tables, forms and smooth motion design.",
         tags: ["Next.js", "TypeScript", "React Query", "Drizzle ORM"],
@@ -100,7 +100,7 @@ const PORTFOLIO_CARDS = [
     {
         classList: "col-lg-12",
         link: "#",
-        img: "/assets/imgs/placeholder/project-wide.svg",
+        img: "/assets/imgs/projects/programmers-squad.svg",
         title: "Programmers Squad — Company Portfolio Site",
         description: "Company portfolio site designed and built end-to-end during my time at Programmers Squad.",
         tags: ["Next.js", "Tailwind CSS"],
@@ -184,7 +184,7 @@ export default function Section4() {
                                         <div className="card_case__studies-thumb anim-zoomin">
                                             <Link to="#">
                                                 <img
-                                                    src="/assets/imgs/placeholder/project-wide.svg"
+                                                    src="/assets/imgs/projects/alumni-portal.svg"
                                                     alt="University of Lahore Alumni Portal"
                                                     width={800}
                                                     height={500}
