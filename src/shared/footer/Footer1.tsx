@@ -29,6 +29,7 @@ const FOOTER_SERVICES = [
 
 const SOCIAL_LINKS = [
   { label: "LinkedIn", href: SITE.linkedin },
+  { label: "GitHub", href: SITE.github },
 ] as const;
 
 

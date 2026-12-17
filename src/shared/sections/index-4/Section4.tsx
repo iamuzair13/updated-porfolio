@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import PortfolioCard3 from "@/shared/cards/PortfolioCard3";
 import RevealText from "@/shared/effects/RevealText";
 import { SITE } from "@/config/site";
-import { anchorClickHandler } from "@/shared/utils/scrollTo";
 
 // Home 4 Section 4 - Projects + About
 
@@ -103,13 +102,13 @@ export default function Section4() {
                                 data-fade-from="bottom"
                                 data-ease="bounce"
                             >
-                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
+                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
                                     {ARROW_CIRCLE}
                                 </a>
-                                <a className="at-btn z-index-1" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
-                                    Get in Touch
+                                <a className="at-btn z-index-1" href={SITE.github} target="_blank" rel="noopener noreferrer">
+                                    View GitHub
                                 </a>
-                                <a className="at-btn-circle" href="#contact" onClick={(e) => anchorClickHandler(e, "#contact")}>
+                                <a className="at-btn-circle" href={SITE.github} target="_blank" rel="noopener noreferrer">
                                     {ARROW_CIRCLE}
                                 </a>
                             </div>
