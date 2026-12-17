@@ -89,7 +89,7 @@ export default function Section1() {
                                     [{SITE.role} — {SITE.location}]
                                 </span>
                             </div>
-                            <div className="col-xxl-5 col-lg-5 mb-5 mb-lg-0 pe-xxl-5">
+                            <div className="col-xxl-7 col-lg-7 mb-5 mb-lg-0 pe-xxl-5">
                                 <h4 className="sec-1-home-4__headline fw-600 text-white mb-4 mb-md-5 lh-1">
                                     I build institutional and product-grade systems with React, Next.js, TypeScript and Node — now engineering AI-powered applications.
                                 </h4>
@@ -103,9 +103,7 @@ export default function Section1() {
                                         <span className="text-2">GET IN TOUCH</span>
                                     </AtBtn>
                                 </div>
-                            </div>
-                            <div className="col-xxl-4 col-lg-6 col-md-10 ms-lg-auto mt-lg-0 mt-4">
-                                <div className="sec-1-home-4__tags d-flex flex-wrap gap-3 mt-40">
+                                <div className="sec-1-home-4__tags d-flex flex-wrap gap-3 mt-40" style={{ justifyContent: "flex-start" }}>
                                     {TAGS.map((tag, i) => (
                                         <Link key={i} to="#" className="sec-1-home-4__tag">
                                             {tag}

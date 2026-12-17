@@ -37164,11 +37164,19 @@ body.at-magic-cursor #magic-cursor {
   }
 }
 
-.hero-16__name {
-  padding-right: clamp(300px, 30vw, 560px);
+@media (min-width: 992px) {
+  .hero-16__photo {
+    width: min(38vw, 640px);
+    right: clamp(8px, 4vw, 96px);
+  }
+}
+
+.sec-1-home-4-wrap .sec-1-home-4__brand.hero-16__name {
+  font-size: clamp(40px, 7.2vw, 200px);
+  padding-right: clamp(240px, 26vw, 520px);
 }
 @media (max-width: 991.98px) {
-  .hero-16__name {
+  .sec-1-home-4-wrap .sec-1-home-4__brand.hero-16__name {
     padding-right: 0;
   }
 }
